@@ -39,3 +39,7 @@ Basic wiring is illustrated here below
 NerfSerial_Turret_all_servo/NerfSerial_Turret_all_servo.ino
 
 ## Python Code
+
+Object Models can be replaced with a more accurate one OR can be substituted with a facial detection model
+
+object_detect/Object_Detection_Development.ipynb
