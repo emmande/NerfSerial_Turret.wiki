@@ -1,10 +1,14 @@
 # Welcome to the NerfSerial_Turret wiki!
-
-## Project Description
- Nerf targeting system using object detection. Users can choose a type of object to target
-
 ![nerf_TURRET_small](https://github.com/user-attachments/assets/1f39f5b5-873f-41e2-b42b-aafae0525761)
 ![nerf_TURRET2_small](https://github.com/user-attachments/assets/0cece6cd-b010-4266-8c01-4e65d1689786)
+
+## Project Description
+ Nerf targeting system using object detection. Users can choose a type of object to lock-in as targets
+
+## Basic Flow
+Object detection using OpenCV+ Yolov4 running on PC/SBC --> Position of target is captured --> Position passed to arduino via Pyserial 
+
+
 
 
 ## Materials and Parts for Turret
@@ -26,3 +30,6 @@ You can print or assemble a turret that will move a nerf gun mounted with camera
 3. Arduino Uno + Adafruit Motor Shield
 
 ## Wiring
+Basic wiring is illustrated here below
+
+<img width="868" alt="image" src="https://github.com/user-attachments/assets/4e2cec3d-fd0a-4e59-b1da-b03e4fcc9c4e">
