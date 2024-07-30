@@ -43,3 +43,9 @@ NerfSerial_Turret_all_servo/NerfSerial_Turret_all_servo.ino
 Object Models can be replaced with a more accurate one OR can be substituted with a facial detection model
 
 object_detect/Object_Detection_Development.ipynb
+
+## Re-designed Hardware 3D model is now Available
+
+Redesigned nerf gun and turret to make it more durable. Used metal brackets available from IKEA and only printed smaller parts
+
+<img width="407" alt="image" src="https://github.com/user-attachments/assets/df17216f-eeea-478d-b9b2-bfd92c07590e">
