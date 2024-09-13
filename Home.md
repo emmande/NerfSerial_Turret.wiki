@@ -3,6 +3,9 @@
 
 ![nerf_TURRET2_small](https://github.com/user-attachments/assets/0cece6cd-b010-4266-8c01-4e65d1689786)
 
+<img width="836" alt="image" src="https://github.com/user-attachments/assets/1e6ea086-c9ac-420f-9d36-38066e311e63">
+
+
 ## Project Description
  Nerf targeting system using object detection. Users can choose a type of object to lock-in as targets
 
