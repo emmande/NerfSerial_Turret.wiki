@@ -27,6 +27,7 @@ You can print or assemble a turret that will move a nerf gun mounted with camera
 
 
 > *  Turret frame, Gears and Bearings
+> * Steel Bracket from Ikea, recycled PLA spool
 > *  MG 996R Servo motor
 > * Stepper motor or SG90 Servo Motor
 > * Nerf Rival Balls, Small belt pulley
