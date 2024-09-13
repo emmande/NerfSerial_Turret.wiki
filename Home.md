@@ -38,12 +38,18 @@ Basic wiring is illustrated here below
 
 ## Arduino Code
 
+Code when using standard adafruit motor Shield:
 NerfSerial_Turret_all_servo/NerfSerial_Turret_all_servo.ino
+
+Code when using mosfet + DRV8833 h-bridge
+NerfSerial_Turret_all_servo/NerfSerial_Turret_no_shield.ino
 
 ## Python Code
 
-Object Models can be replaced with a more accurate one OR can be substituted with a facial detection model
-
+Python Codes for Object Detection, Tracking and Shooting
 object_detect/Object_Detection_Development.ipynb
 
+Python codes for Facial detection, Recognition, Tracking and shooting
+object_detect/ugly_detect_and_Shoot.ipynb
 
+Note: Object detection Models can be replaced with a more accurate one. Facial recognition data collection and training is added in the notebook file
