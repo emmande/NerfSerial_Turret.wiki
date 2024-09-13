@@ -3,7 +3,8 @@
 
 ![nerf_TURRET2_small](https://github.com/user-attachments/assets/0cece6cd-b010-4266-8c01-4e65d1689786)
 
-<img width="836" alt="image" src="https://github.com/user-attachments/assets/1e6ea086-c9ac-420f-9d36-38066e311e63">
+Youtube Demo
+[<img width="836" alt="image" src="https://github.com/user-attachments/assets/1e6ea086-c9ac-420f-9d36-38066e311e63">](https://youtu.be/eleo84mgtWE)
 
 
 ## Project Description
@@ -35,16 +36,20 @@ You can print or assemble a turret that will move a nerf gun mounted with camera
 3. Arduino Uno + Adafruit Motor Shield OR DIY Arduino Shield composed of DRV8833 and Mosfets
 
 ## Wiring
-Basic wiring is illustrated here below
+Basic wiring is illustrated here below. 
 
 <img width="868" alt="image" src="https://github.com/user-attachments/assets/4e2cec3d-fd0a-4e59-b1da-b03e4fcc9c4e">
+
+Note: Wiring for DIY PCB will be added later
 
 ## Arduino Code
 
 Code when using standard adafruit motor Shield:
+
 NerfSerial_Turret_all_servo/NerfSerial_Turret_all_servo.ino
 
-Code when using mosfet + DRV8833 h-bridge
+Code when using mosfet + DRV8833 h-bridge:
+
 NerfSerial_Turret_all_servo/NerfSerial_Turret_no_shield.ino
 
 ## Python Code
