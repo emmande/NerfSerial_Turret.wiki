@@ -1,5 +1,6 @@
 # Welcome to the NerfSerial_Turret wiki!
-![nerf_TURRET_small](https://github.com/user-attachments/assets/1f39f5b5-873f-41e2-b42b-aafae0525761)
+<img width="268" alt="image" src="https://github.com/user-attachments/assets/721bb2a3-88ab-4869-b10b-ed6390767b6d">
+
 ![nerf_TURRET2_small](https://github.com/user-attachments/assets/0cece6cd-b010-4266-8c01-4e65d1689786)
 
 ## Project Description
@@ -11,23 +12,24 @@ Object detection using OpenCV+ Yolov4 running on PC/SBC --> Position of target i
 
 
 
-## Materials and Parts for Turret
+## Materials and Parts for X-Y Turret and Balista
 
 You can print or assemble a turret that will move a nerf gun mounted with camera along an X and Y rotation. I opted to design mine using Fusion 360. I will share the design later however here are the basic parts
-1.  Up/Down Turret
-<img width="330" alt="image" src="https://github.com/user-attachments/assets/88c39c06-d74c-4057-9ed6-358ac89ebc7e">
+
+<img width="231" alt="image" src="https://github.com/user-attachments/assets/eb924de4-2651-4fcb-b682-612e622f59df">
+
+<img width="266" alt="image" src="https://github.com/user-attachments/assets/69fccfae-561d-499b-bccf-9c92ff7ad7e8">
+
 
 
 > *  Turret frame, Gears and Bearings
 > *  MG 996R Servo motor
-2.  Rotating Platform for left and right movement
-<img width="429" alt="image" src="https://github.com/user-attachments/assets/0df999b0-0f88-4d67-8527-a99a68616fcb">   
-<img width="401" alt="image" src="https://github.com/user-attachments/assets/3b1bfca7-0b4c-4c2e-ab51-52e5e494c879">
-
-
 > * Stepper motor or SG90 Servo Motor
-> * Platform, gears and bearings
-3. Arduino Uno + Adafruit Motor Shield
+> * Nerf Rival Balls, Small belt pulley
+> * 6V DC motors
+> * 3D printed Parts
+
+3. Arduino Uno + Adafruit Motor Shield OR DIY Arduino Shield composed of DRV8833 and Mosfets
 
 ## Wiring
 Basic wiring is illustrated here below
@@ -44,8 +46,4 @@ Object Models can be replaced with a more accurate one OR can be substituted wit
 
 object_detect/Object_Detection_Development.ipynb
 
-## Re-designed Hardware 3D model is now Available
 
-Redesigned nerf gun and turret to make it more durable. Used metal brackets available from IKEA and only printed smaller parts
-
-<img width="407" alt="image" src="https://github.com/user-attachments/assets/df17216f-eeea-478d-b9b2-bfd92c07590e">
