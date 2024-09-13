@@ -46,10 +46,12 @@ NerfSerial_Turret_all_servo/NerfSerial_Turret_no_shield.ino
 
 ## Python Code
 
-Python Codes for Object Detection, Tracking and Shooting
+Python Codes for Object Detection, Tracking and Shooting:
+
 object_detect/Object_Detection_Development.ipynb
 
-Python codes for Facial detection, Recognition, Tracking and shooting
+Python codes for Facial detection, Recognition, Tracking and shooting:
+
 object_detect/ugly_detect_and_Shoot.ipynb
 
 Note: Object detection Models can be replaced with a more accurate one. Facial recognition data collection and training is added in the notebook file
